@@ -12,7 +12,7 @@ rho_0 = 1942  # kg/m^3
 delta_r = 1000  # m
 
 # Linear-case parameters
-k = 0.3  # rho_c/rho_s
+k = 0.3  # rho_s/rho_c
 rho_centre = 4 * rho_0 / (1 + 3*k)  # kg/m^3, from M(R): mean density = (rho_c + 3 rho_s)/4, lecture 1.1, slide 38
 rho_surface = k * rho_centre  # kg/m^3
 
