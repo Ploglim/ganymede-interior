@@ -294,27 +294,109 @@ def plot_mantle_sensitivity(sens, rho_limit, save_path=None):
         plt.savefig(save_path, bbox_inches="tight")
     plt.show()
 
+
+def run_m1_model(rho_mantle, base_densities):
+    """Fit M1 for one mantle density and return the fitted radii and full profile.
+
+    Returns
+    -------
+    R_rock, R_core : float
+        Fitted radii [m].
+    results : dict
+        Output of compute_profile for the fitted model (r, rho, M, g, p, bulk values).
+    """
+    densities = dict(base_densities, mantle=rho_mantle)
+
+    R_rock_fit, R_core_fit, physical = solve_m1(densities)
+
+    if physical is False:
+        raise ValueError("Physical solution was not found.")
+
+    r, rho = build_layered_model(R_rock_fit, R_core_fit, densities)
+
+    results = compute_profile(r, rho)
+
+    return R_rock_fit, R_core_fit, results
+
+
+def plot_m1_profiles(models, save_path=None):
+    """Plot density, gravity and pressure profiles of the M1 min/mean/max models.
+
+    Parameters
+    ----------
+    models : dict
+        Keyed by model name ('min', 'mean', 'max'); each entry holds 'rho_mantle' [kg/m^3]
+        and 'results' (output of compute_profile for the fitted model).
+    save_path : str or Path, optional
+        If given, the figure is saved there.
+    """
+    fig, axes = plt.subplots(1, 3, figsize=(15, 4.5))
+
+    for name, m in models.items():
+        res = m["results"]
+        r_km = res["r"] / 1e3
+        label = rf"{name} ($\rho_\mathrm{{mantle}}$ = {m['rho_mantle']:.0f} kg m$^{{-3}}$)"
+
+        axes[0].plot(r_km, res["rho"], label=label)
+        axes[1].plot(r_km, res["g"], label=label)
+        axes[2].plot(r_km, res["p"] / 1e9, label=label)
+
+    axes[0].set_ylabel(r"$\rho$ [kg m$^{-3}$]")
+    axes[1].set_ylabel(r"$g$ [m s$^{-2}$]")
+    axes[2].set_ylabel(r"$p$ [GPa]")
+    for ax in axes:
+        ax.set_xlabel(r"$r$ [km]")
+    axes[0].legend()
+
+    plt.tight_layout()
+    if save_path is not None:
+        plt.savefig(save_path, bbox_inches="tight")
+    plt.show()
+
+
 if __name__ == "__main__":
     rho_nom = {layer: values["nom"] for layer, values in rho_table.items()}
-
-    # checks_build_layered_model()   # grid + homogeneous tests (pass)
-    # check_dense_mantle(rho_nom)    # dense mantle: MoI ~0.313 < 0.3161 even without core
-
-    # Nominal densities (mantle 3530): expected to have no physical solution
-    R_rock_fit, R_core_fit, ok = solve_m1(rho_nom)
-    print("Nominal mantle:", ok, R_rock_fit / 1e3, R_core_fit / 1e3)
-
-    # Light mantle (3250): expected to have a physical solution
-    R_rock_fit, R_core_fit, ok = solve_m1(dict(rho_nom, mantle=3250))
-    print("Light mantle:  ", ok, R_rock_fit / 1e3, R_core_fit / 1e3)
-
-    # put comment here
-    sens = mantle_sensitivity(np.arange(3400, 3426, 1), rho_nom)
-    for i in range(len(sens["rho_mantle"])):
-        print(sens["rho_mantle"][i], sens["R_rock"][i] / 1e3, sens["R_core"][i] / 1e3, sens["physical"][i])
-
+    #
+    # # checks_build_layered_model()   # grid + homogeneous tests (pass)
+    # # check_dense_mantle(rho_nom)    # dense mantle: MoI ~0.313 < 0.3161 even without core
+    #
+    # # Nominal densities (mantle 3530): expected to have no physical solution
+    # R_rock_fit, R_core_fit, ok = solve_m1(rho_nom)
+    # print("Nominal mantle:", ok, R_rock_fit / 1e3, R_core_fit / 1e3)
+    #
+    # # Light mantle (3250): expected to have a physical solution
+    # R_rock_fit, R_core_fit, ok = solve_m1(dict(rho_nom, mantle=3250))
+    # print("Light mantle:  ", ok, R_rock_fit / 1e3, R_core_fit / 1e3)
+    #
+    # # put comment here
+    # sens = mantle_sensitivity(np.arange(3400, 3426, 1), rho_nom)
+    # for i in range(len(sens["rho_mantle"])):
+    #     print(sens["rho_mantle"][i], sens["R_rock"][i] / 1e3, sens["R_core"][i] / 1e3, sens["physical"][i])
+    #
     FIG_DIR = Path(__file__).parent / "figures"
     FIG_DIR.mkdir(exist_ok=True)
-    sens = mantle_sensitivity(np.arange(3250, 3551, 25), rho_nom)
-    plot_mantle_sensitivity(sens, rho_limit=3403, save_path=FIG_DIR / "m1_mantle_sensitivity.pdf")
+    # sens = mantle_sensitivity(np.arange(3250, 3551, 25), rho_nom)
+    # plot_mantle_sensitivity(sens, rho_limit=3403, save_path=FIG_DIR / "m1_mantle_sensitivity.pdf")
+
+    # Min / mean / max models
+    model_densities = {"min": 3250, "mean": 3325, "max": 3400}   # mantle density [kg/m^3]
+    models = {}
+    for name, rho_mantle in model_densities.items():
+        R_rock_fit, R_core_fit, results = run_m1_model(rho_mantle, rho_nom)
+        models[name] = {"rho_mantle": rho_mantle, "R_rock": R_rock_fit,
+                        "R_core": R_core_fit, "results": results}
+
+    # Summary table
+    R_ocean_floor = R - D_Ih - D_ocean
+    print(f"{'model':6s} {'rho_m':>6s} {'R_rock':>8s} {'R_core':>8s} {'D_hp':>7s} "
+          f"{'p_c':>7s} {'M':>11s} {'MoI':>7s}")
+    print(f"{'':6s} {'kg/m3':>6s} {'km':>8s} {'km':>8s} {'km':>7s} {'GPa':>7s} {'kg':>11s} {'-':>7s}")
+    for name, m in models.items():
+        res = m["results"]
+        print(f"{name:6s} {m['rho_mantle']:6.0f} {m['R_rock']/1e3:8.1f} {m['R_core']/1e3:8.1f} "
+              f"{(R_ocean_floor - m['R_rock'])/1e3:7.1f} {res['p_centre']/1e9:7.3f} "
+              f"{res['M_total']:11.5e} {res['MoI_factor']:7.4f}")
+
+    plot_m1_profiles(models, save_path=FIG_DIR / "m1_profiles.pdf")
+
 
