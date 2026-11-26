@@ -41,6 +41,64 @@ R_core_guess = 437e3  # core radius [m]
 # ---------------------------------------------------------------
 delta_r = 1e3  # radial step [m], from convergence study
 
+def build_layer_grid(R_rock, R_core):
+    """Build the interface-aligned radial grid and a layer label for each point.
+
+    Same grid and interface convention as M1: a point on an interface belongs to
+    the layer below it; r = 0 belongs to the core.
+
+    Returns
+    -------
+    r : np.ndarray
+        Radial grid from 0 to R [m].
+    layer : np.ndarray of str
+        Layer name per point: 'core', 'mantle', 'hp_ice', 'ocean', 'ice_Ih'.
+
+
+    Raises
+    ------
+    ValueError
+        If the layers are not ordered 0 < R_core < R_rock < ocean floor.
+    """
+
+    if R_rock < R_core or (R - D_Ih - D_ocean) < R_rock or R_core < 0:
+        raise ValueError("The layer must be ordered 0 < R_core < R_rock < ocean floor")
+
+    n_c = math.ceil(R_core / delta_r)
+    if n_c == 0:
+        n_c = 1
+    r_core = np.linspace(0, R_core, n_c + 1)
+    layer_core = np.full(len(r_core), "core")
+
+    n_r = math.ceil((R_rock - R_core) / delta_r)
+    if n_r == 0:
+        n_r = 1
+    r_rock = np.linspace(R_core, R_rock, n_r + 1)[1:]
+    layer_rock = np.full(len(r_rock), "mantle")
+
+    n_hp = math.ceil(((R - D_Ih - D_ocean) - R_rock) / delta_r)
+    if n_hp == 0:
+        n_hp = 1
+    r_high_pressure_ice = np.linspace(R_rock, R - D_Ih - D_ocean, n_hp + 1)[1:]
+    layer_high_pressure_ice = np.full(len(r_high_pressure_ice), "hp_ice")
+
+    n_o = math.ceil(D_ocean / delta_r)
+    if n_o == 0:
+        n_o = 1
+    r_ocean = np.linspace(R - D_Ih - D_ocean, R - D_Ih, n_o + 1)[1:]
+    layer_ocean = np.full(len(r_ocean), "ocean")
+
+    n_cr = math.ceil(D_Ih / delta_r)
+    if n_cr == 0:
+        n_cr = 1
+    r_icy_crust = np.linspace(R - D_Ih, R, n_cr + 1)[1:]
+    layer_icy_crust = np.full(len(r_icy_crust), "ice_Ih")
+
+    r = np.concatenate([r_core, r_rock, r_high_pressure_ice, r_ocean, r_icy_crust])
+    layer = np.concatenate([layer_core, layer_rock, layer_high_pressure_ice, layer_ocean, layer_icy_crust])
+
+    return r, layer
+
 
 def build_layered_model(R_rock, R_core, densities):
     """Build an interface-aligned radial grid and density array for the 5-layer M1 model.
@@ -63,48 +121,11 @@ def build_layered_model(R_rock, R_core, densities):
         Radial grid from 0 to R [m].
     rho : np.ndarray
         Density at each grid point [kg/m^3].
-
-    Raises
-    ------
-    ValueError
-        If the layers are not ordered 0 < R_core < R_rock < ocean floor.
     """
 
-    if R_rock < R_core or (R - D_Ih - D_ocean) < R_rock or R_core < 0:
-        raise ValueError("The layer must be ordered 0 < R_core < R_rock < ocean floor")
+    r, layer = build_layer_grid(R_rock, R_core)
 
-    n_c = math.ceil(R_core / delta_r)
-    if n_c == 0:
-        n_c = 1
-    r_core = np.linspace(0, R_core, n_c + 1)
-    rho_core = np.full_like(r_core, densities["core"])
-
-    n_r = math.ceil((R_rock - R_core) / delta_r)
-    if n_r == 0:
-        n_r = 1
-    r_rock = np.linspace(R_core, R_rock, n_r + 1)[1:]
-    rho_rock = np.full_like(r_rock, densities["mantle"])
-
-    n_hp = math.ceil(((R - D_Ih - D_ocean) - R_rock) / delta_r)
-    if n_hp == 0:
-        n_hp = 1
-    r_high_pressure_ice = np.linspace(R_rock, R - D_Ih - D_ocean, n_hp + 1)[1:]
-    rho_high_pressure_ice = np.full_like(r_high_pressure_ice, densities["hp_ice"])
-
-    n_o = math.ceil(D_ocean / delta_r)
-    if n_o == 0:
-        n_o = 1
-    r_ocean = np.linspace(R - D_Ih - D_ocean, R - D_Ih, n_o + 1)[1:]
-    rho_ocean = np.full_like(r_ocean, densities["ocean"])
-
-    n_cr = math.ceil(D_Ih / delta_r)
-    if n_cr == 0:
-        n_cr = 1
-    r_icy_crust = np.linspace(R - D_Ih, R, n_cr + 1)[1:]
-    rho_icy_crust = np.full_like(r_icy_crust, densities["ice_Ih"])
-
-    r = np.concatenate([r_core, r_rock, r_high_pressure_ice, r_ocean, r_icy_crust])
-    rho = np.concatenate([rho_core, rho_rock, rho_high_pressure_ice, rho_ocean, rho_icy_crust])
+    rho = np.array([densities[name] for name in layer])
 
     return r, rho
 
