@@ -16,3 +16,4 @@ env/
 # Windows / OneDrive
 Thumbs.db
 desktop.ini
+*.npz

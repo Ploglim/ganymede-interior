@@ -1,0 +1,409 @@
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+PlanetProfile, Software framework for constructing interior structure models based on planetary properties.
+    Copyright (C) 2018 Steven D. Vance
+    This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by 
+    the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+    This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+[INFO] Body name: Ganymede
+[INFO] Body name: Ganymede
+[LBFTD WARNING] Dimensions {'P', 'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P', 'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P', 'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P', 'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P'} contain values that fall outside the knot sequence for the given spline.
+[INFO] Upper ice transition pressure: 92.305 MPa, thickness: 69.168 km.
+[INFO] Ocean layers complete. zMax: 982.3 km, upper ice thickness zb: 69.168 km.
+[INFO] Found matching MoI of 0.3162 (C/MR^2 = 0.3161 +/- 0.0040) for rho_sil = 3239 kg/m^3, R_sil = 0.714 R_G, P_HydroMax = 1416.3 MPa, R_core = 0.15 R, M_tot = 0.9997 M_G.
+[WARNING] Negative temperature gradient starting at index 360. This indicates that internal heating parameters Qrad_Wkg and/or Htidal_Wm3 are likely set too high to be consistent with the heat flux into the ocean. The current configuration represents a non-equilibrium state.
+[INFO] Profile saved to file: Ganymede\GanymedeProfile_PureH2O_Tb265K.txt
+[INFO] Calculating reference profiles for PureH2O at {0} ppt.
+[WARNING] Input Tmin less than SeaFreeze limit for PureH2O. Resetting to SF min of 239.0 K.
+[LBFTD WARNING] Dimensions {'P', 'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P', 'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P', 'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P', 'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'T'} contain values that fall outside the knot sequence for the given spline.
+[LBFTD WARNING] Dimensions {'P'} contain values that fall outside the knot sequence for the given spline.
+[WARNING] Attempted to plot conductivities, but no profile had above the cutoff setting of 0.001. Excluding sigma plot.
+[WARNING] Params.CALC_ASYM is True, but no asymmetric shape file was found.
+[WARNING] No shape file was found for Ganymede\inductionData\GanymedeShape_4piNormDepth*.txt. Asymmetry will be modeled only for the gravity coefficients, if they are nonzero.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+[ERROR] Asymmetric shape file Ganymede\inductionData\GanymedeProfile_PureH2O_Tb265K_asymDevs.mat not found. Asymmetric shape plotting will be skipped.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+[WARNING] A LaTeX installation was not found. LaTeX will not be used for plot labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+A LaTeX installation was not found. Some plots may have fallback options in labels.
+[WARNING] Induction calculations have only been completed for some bodies. Asymmetry contour plotting will be skipped.
+WARNING: parallel setting should be boolean, it is: <class 'bool'>.
+Reverting to serial operation.
+[PROFILE] Profile 1/1 complete!
+[INFO] For table setup, add this to your document preamble:
+        \usepackage[version=4]{mhchem}\n        \usepackage{siunitx}\n        \usepackage{upgreek}
+        \sisetup{group-separator={\,}, group-minimum-digits={5}, group-digits={integer}}
+        
+[INFO] Layer tables:
+[INFO] PureH2O_Tb265K
+        \section*{Ganymede}
+        \begin{tabular}{ l l l l l l }
+        \hline
+\textbf{Layer} & \textbf{Radius ($\si{km}$)} & \textbf{Density ($\si{kg\,m^{-3}}$)} & \textbf{Thickness ($\si{km}$)} & \textbf{Shear modulus ($\si{GPa}$)} & \textbf{Conductivity ($\si{S\,m^{-1}}$)} \\ 
+            Conductive ice Ih & \num{2631.2} & \num{930} & \num{25.3} & \num{4.1} & \num{1.0e-08} \\ 
+            Convective ice Ih & \num{2605.9} & \num{926} & \num{43.5} & \num{3.6} & \num{1.0e-08} \\ 
+            Pure~\ce{H2O} ocean & \num{2562.0} & \num{1129} & \num{374.8} & \num{0.0} & \num{1.00e-05} \\ 
+            Ice VI & \num{2187.3} & \num{1356} & \num{308.6} & \num{6.6} & \num{1.0e-08} \\ 
+            Mantle & \num{1878.7} & \num{3239} & \num{1496.7} & \num{35.8} & \num{1.0e-16} \\ 
+            Core & \num{382.0} & \num{7180} & \num{382.0} & \num{55.2} & \num{1.0e+06} \\ 
+        \hline\end{tabular}
+        
+[INFO] For table setup, add this to your document preamble:
+        \usepackage[version=4]{mhchem}\n        \usepackage{siunitx}\n        \usepackage{upgreek}
+        \sisetup{group-separator={\,}, group-minimum-digits={5}, group-digits={integer}}
+        
+[INFO] Comparison tables:
+[INFO] \begin{tabular}{ c c }
+    \hline
+         & \textbf{Ganymede} \\
+         Ocean comp. & Pure~\ce{H2O} \\
+        $M~(\si{kg})$ & $\num{1.4815e+23}$ \\
+        $M_\mathrm{model}~(\si{kg})$ & $\num{1.4811e+23}$ \\
+        $C/MR^2$ & $0.3161\pm0.004$ \\
+        $C_\mathrm{model}/MR^2$ & $0.31621\substack{+0.00030 \\ -0.00029}$ \\
+        $\rho_\mathrm{rock,mean}~(\si{kg\,m^{-3}})$ & $\num{3239}$ \\
+        $T_b~(\si{K})$ & $\num{265}$ \\
+        $q_\mathrm{surf}~(\si{mW\,m^{-2}})$ & $\num{13.4}$ \\
+        $q_\mathrm{con}~(\si{mW\,m^{-2}})$ & $\num{14.1}$ \\
+        $\eta_\mathrm{con}~(\si{Pa\,s})$ & $\num{3.90e+14}$ \\
+        $D_\mathrm{Ih}~(\si{km})$ & $\num{69.2}$ \\
+        $D_\mathrm{ocean}~(\si{km})$ & $\num{374.8}$ \\
+        $D_\mathrm{VI}~(\si{km})$ & $\num{308.6}$ \\
+        $\overline{\sigma}_\mathrm{ocean}~(\si{S\,m^{-1}})$ & $\num{0.0}$ \\
+        $R_\mathrm{surf}~(\si{km})$ & $\num{2631.2}$ \\
+        $R_\mathrm{rock}~(\si{km})$ & $\num{1878.7}$ \\
+        $R_\mathrm{core}~(\si{km})$ & $\num{382.0}$ \\
+    \hline\end{tabular}
+    
+[INFO] 
+    Models printed:
+PureH2O_Tb265K
+    Body mass (kg): 1.48148e+23
+    Computed mass (kg): 1.48109e+23
+    Input C/MR^2: 0.3161 +/- 0.0040
+                (-)  0.31593
+    Computed C/MR^2: 0.31621
+                (+)  0.31651
+    z_b (km): 69.2
+    Ocean thickness D (km): 374.8
+    Mean ocean density (kg/m^3): 1129.4
+    T_b (K): 265
+    T_silTop (K): 322.4
+    T_CMB (K): 388.1
+    T_center (K): 398.5
+    qOcBot (mW/m^2): 26.2
+    qSurf (mW/m^2): 13.4
+    Mean ocean conductivity sigma (S/m): 0.00
+    Mean pore sigma (S/m): nan
+    
+    Max phi_sil (%): 0.0
+    Max phi_ice (%): 0.0
+    
+    z(km) ice I: 0.0
+    z(km) clath: nan
+    z(km) ice II (wet): nan
+    z(km) ice III (und): nan
+    z(km) ice III (wet): nan
+    z(km) ice V (und): nan
+    z(km) ice V (wet): nan
+    z(km) ice VI: 443.9
+    dz(km) ice I: 69.2
+    dz(km) clath: nan
+    dz(km) ice II (wet): nan
+    dz(km) ice III (und): nan
+    dz(km) ice III (wet): nan
+    dz(km) ice V (und): nan
+    dz(km) ice V (wet): nan
+    dz(km) ice VI: 308.6
+    dz(km) wet ice II + III + V + VI: 308.6
+    Total wet hydrosphere (km): 683.4
+    Ice shell Rayleigh number Ra: 1.87e+07
+    Critical Rayleigh number Ra_crit: 1.68e+06
+    Conductive lid thickness e (km): 25.30
+    Convecting layer thickness D_conv (km): 42.08
+    Lower TBL thickness delta (km): 1.44
+    
+    Mass fraction H2O (%): 38.6
+    Mass fraction solutes (%): 0.0
+    Mass fraction silicates (%): 60.2
+    Mass fraction iron core (%): 1.1
+    
+                   (-)  56.7
+    Best fit R_Fe (km): 382.0
+                   (+)  562.2
+                    (-)  1853.5
+    Best fit R_sil (km): 1878.7
+                    (+)  1890.5
+                        (-)  3237.7
+    Best fit rho_sil (kg/m^3): 3238.7
+                        (+)  3243.6
+    
+    Induction properties for each excitation:
+                          Ganymede
+        Excitation name Period (h) Amplitude A
+            orbital    171.700       0.003
+            synodic     10.530       0.007
+        synodic 2nd      5.270       0.013
+        Excitation name Period (h) Phase phi (deg)
+            orbital    171.700        7.34
+            synodic     10.530       63.95
+        synodic 2nd      5.270       75.78
+    
